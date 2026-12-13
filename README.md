@@ -1,4 +1,5 @@
 <p align="center">
+* [Muart API MCP](https://github.com/Stark-Will/muart-mcp): Remote Streamable HTTP MCP server (`https://muart.ai/mcp`) for [Muart API](https://muart.ai/), providing unified pay-as-you-go image, video, 3D mesh, and audio generation.
   <img src="assets/banner.png" alt="Awesome Generative AI - a builder-first map of the generative AI stack" width="100%"/>
 </p>
 
